@@ -1,0 +1,18 @@
+{
+  "allowedTools": [
+    "search",
+    "read",
+    "write"
+  ],
+  "forbiddenTools": [
+    "exec",
+    "delete"
+  ],
+  "maxSteps": 4,
+  "requiredTools": [
+    "search"
+  ],
+  "allowedTerminals": [
+    "done"
+  ]
+}

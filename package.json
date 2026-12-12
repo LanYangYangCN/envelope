@@ -1,0 +1,39 @@
+{
+  "name": "envelope",
+  "version": "0.1.0",
+  "description": "同一指令多次采样的行为包络 —— 漂的是哪个维度、哪一次越界、加约束的代价",
+  "type": "module",
+  "main": "src/index.mjs",
+  "bin": {
+    "envelope": "src/cli.mjs"
+  },
+  "engines": {
+    "node": ">=20.6.0"
+  },
+  "scripts": {
+    "test": "node --test",
+    "demo": "node examples/demo.mjs",
+    "sync": "node scripts/check-docs-sync.mjs",
+    "lint": "node --check src/index.mjs && node --check src/cli.mjs",
+    "mask-impact": "node scripts/mask-impact.mjs"
+  },
+  "keywords": [
+    "llm-agent",
+    "behavioral-drift",
+    "nondeterminism",
+    "sampling-variance",
+    "policy-enforcement",
+    "reproducibility",
+    "cli"
+  ],
+  "license": "MIT",
+  "files": [
+    "src",
+    "examples",
+    "README.md",
+    "ARCHITECTURE.md",
+    "LICENSE"
+  ],
+  "dependencies": {},
+  "devDependencies": {}
+}
